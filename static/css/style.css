@@ -1,0 +1,15 @@
+:root{--bg:#080f1d;--panel:#111d30;--line:#26364d;--muted:#9aaac0;--text:#edf4ff;--blue:#4f8cff}
+body{background:radial-gradient(circle at 15% 0%,#142641 0,#080f1d 42%);color:var(--text);min-height:100vh}
+.navbar{background:#080f1ddd;backdrop-filter:blur(12px)}
+.navbar-brand{letter-spacing:.14em;font-size:.95rem}.brand-mark{display:inline-grid;place-items:center;background:var(--blue);width:27px;height:27px;border-radius:8px;margin-right:8px}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:750;letter-spacing:-.04em}h2{font-size:1.25rem;font-weight:700;margin:8px 0 16px}
+a{color:#8db6ff;text-decoration:none}a:hover{color:white}
+.panel,.stat-card{background:linear-gradient(145deg,#14233a,#101b2d);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 14px 38px #0002}
+.stat-card{min-height:135px}.stat-label,.eyebrow{font-size:.68rem;letter-spacing:.16em;color:#85a1c6;font-weight:700}.stat-value{font-size:2.2rem;font-weight:750;line-height:1.3;margin:7px 0}
+.muted{color:var(--muted)}.form-control{background:#0b1627;border-color:#31445f;color:white;padding:.7rem .85rem}.form-control:focus{background:#0b1627;color:white;border-color:var(--blue);box-shadow:0 0 0 .2rem #4f8cff25}
+.form-label{color:#c9d7e9;font-size:.88rem}.form-check-input{background-color:#0b1627;border-color:#64748b}.btn-primary{background:#3979ed;border-color:#3979ed;font-weight:650}.btn-primary:hover{background:#2865d2}
+.table{--bs-table-bg:transparent;--bs-table-color:#dce8f7;--bs-table-border-color:#26364d;font-size:.88rem}.table thead th{color:#8da5c4;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
+.notice{background:#1c2b42;border:1px solid #344b6b;border-radius:10px;padding:12px;color:#b8c9df;font-size:.82rem}
+.auth-wrap{min-height:70vh;display:grid;place-items:center}.auth-panel{width:min(100%,440px);padding:32px}
+.risk{display:inline-block;padding:4px 9px;border-radius:30px;font-size:.72rem;font-weight:700;background:#26364d}.risk-critical{background:#632a3b;color:#ffb4c4}.risk-high{background:#5a3828;color:#ffd0a7}.risk-medium{background:#594d25;color:#f8e49b}.risk-low{background:#1e493f;color:#a8f0d7}.risk-n\/a{color:#b9c6d8}
+footer{margin-top:4rem}

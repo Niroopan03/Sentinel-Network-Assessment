@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block title %}History{% endblock %}
+{% block content %}
+<div class="eyebrow">ASSESSMENTS</div><h1>Scan history</h1><p class="muted">All scans associated with your account.</p>
+<section class="panel">
+{% if scans %}<div class="table-responsive"><table class="table table-dark table-hover align-middle">
+<thead><tr><th>ID</th><th>Target</th><th>Time</th><th>Status</th><th>Open ports</th><th></th></tr></thead><tbody>
+{% for s in scans %}<tr><td>#{{ s.id }}</td><td class="font-monospace">{{ s.target }}</td><td>{{ s.scan_time }}</td><td><span class="badge text-bg-success">{{ s.status }}</span></td><td>{{ s.open_ports }}</td><td><a href="{{ url_for('scan_detail', scan_id=s.id) }}">Details</a></td></tr>{% endfor %}
+</tbody></table></div>{% else %}<p class="muted mb-0">No scan history available.</p>{% endif %}
+</section>
+{% endblock %}
